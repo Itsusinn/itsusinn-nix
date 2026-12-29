@@ -1,5 +1,5 @@
 {
-  description = "iHsin NixPkgs";
+  description = "itsusinn-nix packages, overlay and NixOS modules";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";

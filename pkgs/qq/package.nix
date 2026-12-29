@@ -34,7 +34,7 @@ let
 
   pname = "qq";
   src = fetchurl {
-    url = "https://github.com/Itsusinn/itsusinn-nixpkgs/releases/download/qq-${version}/QQ_3.2.36_261216_amd64_01.deb";
+    url = "https://github.com/Itsusinn/itsusinn-nix/releases/download/qq-${version}/QQ_3.2.36_261216_amd64_01.deb";
     hash = "sha256-aNp9YaB5j3nmV4j7jAdJfhgAlUw7cRDlEKV20hMS9Iw=";
   };
 in
